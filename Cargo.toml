@@ -1,0 +1,12 @@
+[package]
+name = "kawarp-cover-music-player"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tao = "0.30"
+wry = "0.47"
+tiny_http = "0.12"
+rodio = "0.19"
+rfd = "0.15"
+image = "0.25"
